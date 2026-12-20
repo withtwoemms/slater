@@ -8,7 +8,7 @@ authors = [
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "actionpack>=1.7.15",
+    "actionpack>=1.8.0",
     "numpy>=2.2.6",
     "openai>=2.11.0",
     "pydantic>=2.12.5",
